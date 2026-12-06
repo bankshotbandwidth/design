@@ -21,4 +21,4 @@ cli/                    # CLI 运行时（Windows x64，check / screenshot / con
 
 - 技能包与 CLI 均为 Moonshot AI 的产品资产，本仓库仅作内部评估用途；对外分发或商用前需确认授权。
 - CLI 提供三个命令：`check`（校验 pptd）、`screenshot`（渲染 PNG）、`convert`（PPTX → pptd）；**不含** pptd → PPTX 导出。
-- 相关内部评估文档：《pptd → PPTX 自研渲染器技术评估》《kimi-design 复刻版设计开发文档》。
+- 相关内部评估文档：[`docs/pptd-renderer-tech-assessment.md`](docs/pptd-renderer-tech-assessment.md)（pptd → PPTX 自研渲染器评估）、[`docs/kimi-design-reimpl-dev-doc.md`](docs/kimi-design-reimpl-dev-doc.md)（整套能力的 Python 复刻版设计开发文档）。
